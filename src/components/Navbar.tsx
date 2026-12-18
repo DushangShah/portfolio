@@ -37,7 +37,7 @@ export default function Navbar({ theme, onToggleTheme }: NavbarProps) {
         </ul>
 
         <div className="nav-right">
-          <a href={RESUME_URL} download className="nav-resume-btn">Resume</a>
+          <a href={RESUME_URL} download="Dushang Shah Resume.pdf" className="nav-resume-btn">Resume</a>
           <button
             id="themeToggle"
             className="theme-switch"

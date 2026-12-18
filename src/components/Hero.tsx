@@ -81,7 +81,7 @@ export default function Hero() {
             <a href="#contact" className="btn btn-primary">
               <span>Let's Talk</span>
             </a>
-            <a href={RESUME_URL} download className="btn btn-outline">
+            <a href={RESUME_URL} download="Dushang Shah Resume.pdf" className="btn btn-outline">
               <span>Download Resume</span>
             </a>
           </div>
