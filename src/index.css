@@ -1343,13 +1343,15 @@ body.light-mode .theme-switch-thumb { transform: translateX(24px); }
 .editorial-watermark {
     position: absolute;
     top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
+    right: -5%;
+    transform: translateY(-50%);
     font-family: var(--font-display);
-    font-size: 42vw;
+    font-size: clamp(8rem, 22vw, 20rem);
     font-weight: 800;
-    color: rgba(20, 20, 20, 0.05);
+    color: rgba(20, 20, 20, 0.06);
     line-height: 1;
+    letter-spacing: -0.05em;
+    white-space: nowrap;
     z-index: 0;
     pointer-events: none;
     user-select: none;
