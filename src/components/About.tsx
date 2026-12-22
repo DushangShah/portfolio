@@ -1,4 +1,9 @@
+import { useRef } from 'react';
+import { useTiltEffect } from '../hooks/useTiltEffect';
+
 export default function About() {
+  const tiltRef = useRef<HTMLDivElement>(null);
+  useTiltEffect(tiltRef);
   return (
     <section className="section about" id="about">
       <div className="container">
@@ -50,9 +55,9 @@ export default function About() {
               </div>
             </div>
           </div>
-          <div className="about-image">
+          <div className="about-image about-image-3d" ref={tiltRef}>
             <div className="image-frame">
-              <img src="/profile-photo.png" alt="Dushang Shah" className="profile-photo" />
+              {/* Add your photo later: <img src="/profile-photo.png" alt="Dushang Shah" className="profile-photo" /> */}
               <div className="image-decoration" />
             </div>
           </div>

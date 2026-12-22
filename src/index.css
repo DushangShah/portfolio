@@ -1323,3 +1323,251 @@ body.light-mode .theme-switch-thumb { transform: translateX(24px); }
         align-items: flex-start;
     }
 }
+
+
+/* ============================================
+   HERO — EDITORIAL CREAM/BLACK VARIANT
+   ============================================ */
+   .hero-editorial {
+    position: relative;
+    min-height: 100vh;
+    background: #faf8f2;
+    color: #141414;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    overflow: hidden;
+    padding: calc(var(--nav-height) + 40px) 80px 60px;
+}
+
+.editorial-watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-family: var(--font-display);
+    font-size: 42vw;
+    font-weight: 800;
+    color: rgba(20, 20, 20, 0.05);
+    line-height: 1;
+    z-index: 0;
+    pointer-events: none;
+    user-select: none;
+}
+
+.editorial-social-rail {
+    position: absolute;
+    left: 32px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    z-index: 2;
+}
+.editorial-social-rail a {
+    color: #141414;
+    font-size: 1.1rem;
+    opacity: 0.6;
+    transition: opacity var(--transition-fast), transform var(--transition-fast);
+}
+.editorial-social-rail a:hover { opacity: 1; transform: translateX(4px); }
+
+.editorial-content {
+    position: relative;
+    z-index: 1;
+    max-width: 560px;
+}
+
+.editorial-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    color: #141414;
+    opacity: 0.6;
+    margin-bottom: 20px;
+}
+.editorial-dot {
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: #141414;
+}
+
+.editorial-headline {
+    font-family: var(--font-display);
+    font-size: clamp(2.6rem, 5vw, 3.8rem);
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -1px;
+    color: #141414;
+    margin-bottom: 24px;
+}
+.editorial-script {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 500;
+    font-size: 0.62em;
+    margin-top: 6px;
+    color: #141414;
+}
+
+.editorial-subtitle {
+    font-size: 1.05rem;
+    line-height: 1.75;
+    color: #3a3a3a;
+    margin-bottom: 32px;
+}
+
+.editorial-actions {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    margin-bottom: 28px;
+}
+.editorial-btn {
+    padding: 14px 28px;
+    border-radius: 100px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: all var(--transition-smooth);
+}
+.editorial-btn-filled {
+    background: #141414;
+    color: #faf8f2;
+}
+.editorial-btn-filled:hover { background: #2b2b2b; transform: translateY(-2px); }
+.editorial-btn-outline {
+    background: transparent;
+    color: #141414;
+    border: 1.5px solid #141414;
+}
+.editorial-btn-outline:hover { background: #141414; color: #faf8f2; }
+
+.editorial-location {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.85rem;
+    color: #3a3a3a;
+    opacity: 0.75;
+}
+
+.editorial-photo-wrap {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    height: 100%;
+}
+.editorial-photo {
+    max-height: 78vh;
+    width: auto;
+    object-fit: contain;
+    filter: grayscale(100%);
+    border-radius: 12px;
+}
+
+.editorial-scroll {
+    position: absolute;
+    bottom: 32px;
+    right: 80px;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    color: #141414;
+    opacity: 0.6;
+    font-size: 0.75rem;
+    letter-spacing: 1.5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+.editorial-scroll:hover { opacity: 1; }
+.editorial-scroll .scroll-mouse {
+    width: 20px; height: 32px;
+    border: 1.5px solid #141414;
+    border-radius: 12px;
+    display: flex; justify-content: center; padding-top: 5px;
+}
+.editorial-scroll .scroll-mouse-wheel {
+    width: 3px; height: 7px;
+    border-radius: 2px;
+    background: #141414;
+    animation: scrollPulse 1.6s ease-in-out infinite;
+}
+
+.editorial-resume-chip {
+    position: absolute;
+    top: calc(var(--nav-height) + 24px);
+    right: 80px;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border-radius: 100px;
+    background: #141414;
+    color: #faf8f2;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+    .hero-editorial {
+        grid-template-columns: 1fr;
+        padding: calc(var(--nav-height) + 24px) 24px 60px;
+        text-align: left;
+    }
+    .editorial-photo-wrap { order: -1; margin-bottom: 24px; }
+    .editorial-photo { max-height: 42vh; }
+    .editorial-social-rail, .editorial-scroll, .editorial-resume-chip { display: none; }
+    .editorial-watermark { font-size: 60vw; }
+}
+
+
+/* ============================================
+   SITE-WIDE THEME OVERRIDE — CREAM / BLACK EDITORIAL
+   ============================================ */
+   :root,
+   body.dark-mode,
+   body.light-mode {
+       --bg-primary: #faf8f2 !important;
+       --bg-secondary: #f2efe6 !important;
+       --bg-card: #f2efe6 !important;
+       --text-primary: #141414 !important;
+       --text-secondary: #3a3a3a !important;
+       --text-muted: #6b6b6b !important;
+       --accent: #141414 !important;
+       --accent-light: #141414 !important;
+       --accent-secondary: #3a3a3a !important;
+       --gradient-accent: linear-gradient(135deg, #141414 0%, #3a3a3a 100%) !important;
+       --border: rgba(20, 20, 20, 0.12) !important;
+       --border-hover: rgba(20, 20, 20, 0.3) !important;
+       --tag-bg: rgba(20, 20, 20, 0.06) !important;
+       --tag-border: rgba(20, 20, 20, 0.15) !important;
+       --shadow-glow: 0 8px 24px rgba(20, 20, 20, 0.15) !important;
+   }
+   
+   body.dark-mode, body.light-mode {
+       background: #faf8f2 !important;
+       color: #141414 !important;
+   }
+   
+   /* Cursor glow and any leftover indigo gradients read oddly on cream — tone them down */
+   .cursor-glow {
+       background: radial-gradient(circle, rgba(20,20,20,0.06) 0%, transparent 70%) !important;
+   }
+
+
+.about-image-3d {
+    transition: transform 0.1s ease-out;
+    transform-style: preserve-3d;
+    will-change: transform;
+}
