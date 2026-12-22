@@ -1,7 +1,5 @@
-import { useRef } from 'react';
 import {
   HERO_LOCATION,
-  RESUME_URL,
   SOCIAL_ICON_LINKS,
 } from '../data/content';
 
@@ -14,8 +12,6 @@ function scrollToNextSection() {
 }
 
 export default function Hero() {
-  const gridRef = useRef<HTMLDivElement>(null);
-
   return (
     <section className="hero-editorial" id="hero">
       <div className="editorial-watermark" aria-hidden="true">DS</div>
@@ -71,9 +67,6 @@ export default function Hero() {
           <div className="scroll-mouse-wheel" />
         </div>
       </button>
-
-      
-      <div ref={gridRef} style={{ display: 'none' }} />
     </section>
   );
 }
